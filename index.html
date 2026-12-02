@@ -62,7 +62,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
   position: fixed; top: 0; left: 0; right: 0; z-index: 40;
   display: flex; justify-content: space-between; align-items: center; gap: 16px;
   padding: 18px var(--pad);
-  font: 500 12px/1 var(--mono); letter-spacing: .04em; text-transform: uppercase;
+  font: 500 14px/1 var(--sans);
   mix-blend-mode: difference; color: #fff;
 }
 .bar nav { display: flex; gap: 22px; }
@@ -132,8 +132,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 }
 .ready .hero-foot { opacity: 1; transform: none; transition: opacity 1s var(--ease) .8s, transform 1s var(--ease) .8s; }
 .hero-foot p { margin: 0; color: var(--ink-2); }
-.hero-foot .k { display: block; font: 500 11px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); margin-bottom: 6px; }
-.scroll-cue { font: 500 11px/1 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); display: flex; align-items: center; gap: 10px; }
+.hero-foot .k { display: block; font: 500 13px/1.4 var(--sans); color: var(--ink-3); margin-bottom: 6px; }
+.scroll-cue { font: 500 13px/1 var(--sans); color: var(--ink-3); display: flex; align-items: center; gap: 10px; }
 .scroll-cue i { width: 1px; height: 36px; background: var(--rule); position: relative; overflow: hidden; display: block; }
 .scroll-cue i::after { content: ""; position: absolute; left: 0; top: -40%; width: 1px; height: 40%; background: var(--accent); animation: drip 1.8s var(--ease) infinite; }
 @keyframes drip { to { top: 100%; } }
@@ -142,12 +142,12 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .marquee { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); overflow: hidden; padding: 14px 0; user-select: none; }
 .marquee .track { display: flex; width: max-content; animation: slide 60s linear infinite; }
 .marquee:hover .track { animation-play-state: paused; }
-.marquee span { font: 500 13px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); padding-right: 48px; white-space: nowrap; }
+.marquee span { font: 500 15px/1 var(--sans); color: var(--ink-2); padding-right: 48px; white-space: nowrap; }
 .marquee b { color: var(--ink); font-weight: 500; }
 .marquee .dot { color: var(--accent); font-style: normal; }
 .marquee { display: flex; align-items: center; }
 .marquee .track { flex: none; }
-.marquee .mq-k { flex: none; position: relative; z-index: 1; align-self: stretch; display: flex; align-items: center; padding: 0 22px 0 var(--pad); margin: -14px 0; background: var(--bg); border-right: 1px solid var(--rule); color: var(--accent); font: 500 11px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; box-shadow: 24px 0 24px -8px var(--bg); }
+.marquee .mq-k { flex: none; position: relative; z-index: 1; align-self: stretch; display: flex; align-items: center; padding: 0 22px 0 var(--pad); margin: -14px 0; background: var(--bg); border-right: 1px solid var(--rule); color: var(--accent); font: 500 13px/1 var(--sans); box-shadow: 24px 0 24px -8px var(--bg); }
 .marquee .track span { color: var(--ink); }
 @keyframes slide { to { transform: translateX(-50%); } }
 
@@ -156,7 +156,7 @@ section { padding: clamp(80px, 12vw, 160px) var(--pad) 0; }
 .sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 32px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
 .sec-head h2 { font: 600 clamp(36px, 6vw, 80px)/1 var(--serif); letter-spacing: -0.03em; margin: 0; }
 .sec-head h2 em { font-style: italic; font-weight: 400; color: var(--ink-2); }
-.sec-head .count { font: 500 12px/1 var(--mono); color: var(--ink-3); letter-spacing: .06em; }
+.sec-head .count { font: 500 13px/1 var(--sans); color: var(--ink-3); }
 
 /* ---------- project cards ---------- */
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(12px, 1.6vw, 20px); }
@@ -240,11 +240,11 @@ section { padding: clamp(80px, 12vw, 160px) var(--pad) 0; }
 }
 
 .card .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; font: 500 12px/1 var(--mono); color: rgba(236,234,228,.85); }
-.tag { font: 500 11px/1 var(--mono); letter-spacing: .1em; padding: 6px 10px 5px; border-radius: 999px; border: 1px solid currentColor; backdrop-filter: blur(6px); background: rgba(12,13,15,.35); }
+.tag { font: 500 12.5px/1 var(--sans); padding: 6px 11px 6px; border-radius: 999px; border: 1px solid currentColor; backdrop-filter: blur(6px); background: rgba(12,13,15,.35); }
 .tag.long { color: var(--long); }
 .tag.paper { color: var(--accent); }
 .tag.wip { color: var(--ink-2); }
-.card .tk { margin: 0 0 6px; font: 400 12px/1.3 var(--mono); color: rgba(236,234,228,.75); letter-spacing: .04em; }
+.card .tk { margin: 0 0 6px; font: 400 13px/1.3 var(--sans); color: rgba(236,234,228,.75); }
 .card h3 { margin: 0; font: 600 clamp(26px, 2.6vw, 38px)/1.05 var(--serif); letter-spacing: -0.02em; }
 .card.wide h3 { font-size: clamp(24px, 3vw, 42px); max-width: 22ch; }
 .card.wide .sub { max-width: 46ch; }
@@ -275,10 +275,10 @@ section { padding: clamp(80px, 12vw, 160px) var(--pad) 0; }
 /* ---------- since-pitch tracker ---------- */
 .since { margin-top: 16px; padding: 12px 0 0; border-top: 1px solid var(--rule); font: 400 12px/1.4 var(--mono); color: var(--ink-3); }
 .since .row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
-.since .k { text-transform: uppercase; letter-spacing: .08em; font-size: 10.5px; }
+.since .k { font: 500 12.5px/1.3 var(--sans); }
 .since .vals { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 6px; color: var(--ink-2); }
 .since .vals b { font-weight: 500; color: var(--ink); font-size: 15px; }
-.since .call { font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; padding: 4px 8px 3px; border-radius: 999px; border: 1px solid currentColor; }
+.since .call { font: 500 12px/1 var(--sans); padding: 5px 9px; border-radius: 999px; border: 1px solid currentColor; }
 .since .up, .since .vals b.up { color: var(--long); }
 .since .down, .since .vals b.down { color: var(--short); }
 .card:has(.plate) .since + .links { padding-top: 14px; }
@@ -351,7 +351,7 @@ footer { padding: clamp(100px, 14vw, 180px) var(--pad) 28px; }
 .mail { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 28px; font: 400 clamp(16px, 1.8vw, 20px)/1.3 var(--mono); }
 .mail a { color: var(--ink-2); border-bottom: 1px solid var(--rule); padding-bottom: 2px; transition: color .3s, border-color .3s; }
 .mail a:hover { color: var(--accent); border-color: var(--accent); }
-.copy { font: 500 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); background: none; border: 1px solid var(--rule); border-radius: 999px; padding: 7px 11px; cursor: pointer; transition: color .3s, border-color .3s; }
+.copy { font: 500 12.5px/1 var(--sans); color: var(--ink-3); background: none; border: 1px solid var(--rule); border-radius: 999px; padding: 7px 11px; cursor: pointer; transition: color .3s, border-color .3s; }
 .copy:hover, .copy.done { color: var(--accent); border-color: var(--accent); }
 footer .btn { background: transparent; border-color: var(--rule); }
 .legal { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; margin-top: 80px; padding-top: 18px; border-top: 1px solid var(--rule); font: 400 12px/1.5 var(--mono); color: var(--ink-3); }
@@ -508,7 +508,7 @@ footer .btn { background: transparent; border-color: var(--rule); }
 
       <article class="card" style="--plate:#FE6700; --top:rgba(255,255,255,.9)">
         <div class="plate" aria-hidden="true"><img src="assets/nike_logo.png" alt="" style="--w:72%"></div>
-        <div class="top"><span class="tag short">SHORT</span><span>Oct 2026</span></div>
+        <div class="top"><span class="tag short">Short</span><span>Nov 2026</span></div>
         <div>
           <p class="tk">NYSE: NKE</p>
           <h3>Nike, Inc.</h3>
@@ -522,7 +522,7 @@ footer .btn { background: transparent; border-color: var(--rule); }
 
       <article class="card" style="--plate:#0D5DB8; --top:rgba(255,255,255,.85); --tagc:#0D5DB8">
         <div class="plate" aria-hidden="true"><img src="assets/copart_logo.png" alt="" style="--w:84%"></div>
-        <div class="top"><span class="tag long">LONG</span><span>Sep 2026</span></div>
+        <div class="top"><span class="tag long">Long</span><span>Sep 2026</span></div>
         <div>
           <p class="tk">NASDAQ: CPRT</p>
           <h3>Copart, Inc.</h3>
@@ -536,7 +536,7 @@ footer .btn { background: transparent; border-color: var(--rule); }
 
       <article class="card" style="--plate:#F3F2EE">
         <div class="plate" aria-hidden="true"><img src="assets/FTAI.png" alt="" width="600" height="300" style="--w:72%"></div>
-        <div class="top"><span class="tag long">LONG</span><span>Oct 2026</span></div>
+        <div class="top"><span class="tag long">Long</span><span>Oct 2026</span></div>
         <div>
           <p class="tk">NASDAQ: FTAI</p>
           <h3>FTAI Aviation Ltd.</h3>
@@ -550,7 +550,7 @@ footer .btn { background: transparent; border-color: var(--rule); }
 
       <article class="card" style="--plate:#F3F2EE">
         <div class="plate" aria-hidden="true"><img src="assets/SUMCO.png" alt="" width="320" height="320" style="--w:62%"></div>
-        <div class="top"><span class="tag long">LONG</span><span>Apr 2026</span></div>
+        <div class="top"><span class="tag long">Long</span><span>Apr 2026</span></div>
         <div>
           <p class="tk">TSE: 3436</p>
           <h3>SUMCO Corporation</h3>
@@ -582,7 +582,7 @@ footer .btn { background: transparent; border-color: var(--rule); }
           <span class="chrome"><i></i><i></i><i></i><b>wscle.com</b></span>
           <img src="assets/wscle_site.jpg" alt="" loading="lazy" width="1600" height="722">
         </a>
-        <div class="top"><span class="tag live">LIVE</span><span>2026</span></div>
+        <div class="top"><span class="tag live">Live</span><span>2026</span></div>
         <div>
           <p class="tk">Web app · Finance interview prep</p>
           <h3>wscle</h3>
@@ -597,7 +597,7 @@ footer .btn { background: transparent; border-color: var(--rule); }
         <a class="book" href="assets/Multivariable_Calculus_Step_by_Step.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
           <img src="assets/mvc_cover.jpg" alt="" loading="lazy" width="935" height="1210">
         </a>
-        <div class="top"><span class="tag paper">TEXTBOOK</span><span>Nov 2026</span></div>
+        <div class="top"><span class="tag paper">Textbook</span><span>Nov 2026</span></div>
         <div>
           <p class="tk">Mathematics · 249 pages · First edition</p>
           <h3>Multivariable Calculus, Step by Step</h3>
@@ -622,7 +622,7 @@ footer .btn { background: transparent; border-color: var(--rule); }
 
       <article class="card wide rv" style="--tint:#000">
         <img class="fig" src="assets/hltau.jpg" alt="" loading="lazy" width="641" height="487">
-        <div class="top"><span class="tag paper">REVIEW PAPER</span><span>Jan 2026</span></div>
+        <div class="top"><span class="tag paper">Review paper</span><span>Jan 2026</span></div>
         <div>
           <p class="tk">Astrophysics · Planet formation</p>
           <h3>The Cradles of Planets: An Overview of Protoplanetary Disk Theory and Observation</h3>
@@ -641,7 +641,7 @@ footer .btn { background: transparent; border-color: var(--rule); }
           <defs><radialGradient id="star"><stop offset="0" stop-color="#FFF4D6"/><stop offset=".35" stop-color="#F2C66D"/><stop offset="1" stop-color="#F2C66D" stop-opacity="0"/></radialGradient></defs>
           <g transform="rotate(-16)"><path d="M58,0 A58,24.4 0 1,1 -58,0 A58,24.4 0 1,1 58,0" class="o"/><path d="M92,0 A92,38.6 0 1,1 -92,0 A92,38.6 0 1,1 92,0" class="o"/><path d="M172,0 A172,72.2 0 1,1 -172,0 A172,72.2 0 1,1 172,0" class="o o-far"/><circle r="30" fill="url(#star)"/><circle r="3.6" class="p"><animateMotion dur="8s" repeatCount="indefinite" path="M58,0 A58,24.4 0 1,1 -58,0 A58,24.4 0 1,1 58,0"/></circle><circle r="5" class="p"><animateMotion dur="14s" repeatCount="indefinite" path="M92,0 A92,38.6 0 1,1 -92,0 A92,38.6 0 1,1 92,0"/></circle><circle r="12" class="g"><animateMotion dur="60s" repeatCount="indefinite" path="M172,0 A172,72.2 0 1,1 -172,0 A172,72.2 0 1,1 172,0"/></circle></g>
         </svg>
-        <div class="top"><span class="tag wip">IN PROGRESS</span><span>Since Sep 2026</span></div>
+        <div class="top"><span class="tag wip">In progress</span><span>Since Sep 2026</span></div>
         <div>
           <p class="tk">Exoplanets · Population statistics</p>
           <h3>Outer giants and inner planets</h3>
