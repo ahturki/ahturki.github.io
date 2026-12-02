@@ -202,6 +202,16 @@ section { padding: clamp(80px, 12vw, 160px) var(--pad) 0; }
 @media (hover: hover) { .card:hover .shot { transform: translateY(-50%) perspective(1600px) rotateY(-3deg) rotateX(0deg) scale(1.02); } }
 .tag.live { color: var(--accent); }
 
+
+/* book card: the cover set at an angle like a physical copy */
+.card .book { position: absolute; right: 9%; top: 50%; width: min(24%, 260px); z-index: -2; display: block; border-radius: 2px 6px 6px 2px; overflow: hidden;
+  box-shadow: -14px 24px 50px -16px rgba(0,0,0,.75), inset 6px 0 10px -6px rgba(0,0,0,.6);
+  transform: translateY(-50%) perspective(1400px) rotateY(-18deg) rotateZ(2deg); transition: transform 1.1s var(--ease); }
+.card .book::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 7%; background: linear-gradient(90deg, rgba(0,0,0,.35), rgba(255,255,255,.08) 60%, rgba(0,0,0,0)); }
+.card .book img { display: block; width: 100%; height: auto; }
+.card:has(.book)::before { background: linear-gradient(90deg, var(--tint) 40%, rgba(11,38,36,0) 62%); }
+@media (hover: hover) { .card:hover .book { transform: translateY(-50%) perspective(1400px) rotateY(-6deg) rotateZ(0deg) scale(1.03); } }
+
 /* paper card: figure on the right, blended into black */
 .card .fig { position: absolute; top: 0; bottom: 0; right: 0; height: 100%; width: auto; max-width: 62%; object-fit: cover; z-index: -2; transition: transform 1.4s var(--ease); }
 .card:has(.fig)::before { background: linear-gradient(90deg, #000 38%, rgba(0,0,0,.6) 52%, rgba(0,0,0,0) 70%); }
@@ -376,6 +386,9 @@ footer .btn { background: transparent; border-color: var(--rule); }
   .card .fig { left: 0; right: 0; width: 100%; max-width: none; height: 70vw; bottom: auto; }
   .card.wide:has(.orbits) { padding-top: 70vw; }
   .card.wide:has(.shot) { padding-top: 56vw; }
+  .card.wide:has(.book) { padding-top: 92vw; }
+  .card .book { left: 50%; right: auto; top: 22px; width: 52vw; transform: translateX(-50%) perspective(1400px) rotateY(-14deg); }
+  .card:has(.book)::before { background: linear-gradient(180deg, rgba(11,38,36,0) 45%, var(--tint) 90vw); }
   .card .shot { left: 16px; right: 16px; top: 16px; width: auto; transform: none; }
   .card:has(.shot)::before { background: linear-gradient(180deg, rgba(14,18,17,0) 30%, var(--tint) 58vw); }
   .card .orbits { left: 50%; right: auto; top: -6vw; width: 86vw; transform: translateX(-50%); }
@@ -559,7 +572,7 @@ footer .btn { background: transparent; border-color: var(--rule); }
   <section id="projects" aria-labelledby="projects-h">
     <div class="sec-head rv">
       <h2 id="projects-h">Side <em>projects</em></h2>
-      <span class="count">(01)</span>
+      <span class="count">(02)</span>
     </div>
 
     <div class="grid">
@@ -573,9 +586,24 @@ footer .btn { background: transparent; border-color: var(--rule); }
         <div>
           <p class="tk">Web app · Finance interview prep</p>
           <h3>wscle</h3>
-          <p class="sub">Interview prep for quant trading, investment banking and restructuring: 312 lessons, 1,287 practice questions, 24 timed mock interviews with AI feedback on spoken answers, and 14 games and drills. I built it and run it, accounts and paid plans included.</p>
+          <p class="sub">Wscle is a platform I built to help students in their interview prep for quant trading, investment banking and restructuring: 312 lessons, 1,287 practice questions, 24 timed mock interviews with AI feedback on spoken answers, and 14 games and drills.</p>
           <ul class="links">
             <li><a class="btn solid" href="https://www.wscle.com" target="_blank" rel="noopener">Visit wscle.com<svg aria-hidden="true"><use href="#i-ext"/></svg></a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card wide rv" style="--tint:#0B2624">
+        <a class="book" href="assets/Multivariable_Calculus_Step_by_Step.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="assets/mvc_cover.jpg" alt="" loading="lazy" width="935" height="1210">
+        </a>
+        <div class="top"><span class="tag paper">TEXTBOOK</span><span>Nov 2026</span></div>
+        <div>
+          <p class="tk">Mathematics · 249 pages · First edition</p>
+          <h3>Multivariable Calculus, Step by Step</h3>
+          <p class="sub">A textbook I wrote for a first course in multivariable calculus. Fourteen chapters take you from vectors and matrices to the theorems of Green, Gauss and Stokes, with worked examples, practice problems with complete solutions, and a cheat sheet for every chapter.</p>
+          <ul class="links">
+            <li><a class="btn solid" href="assets/Multivariable_Calculus_Step_by_Step.pdf" target="_blank" rel="noopener">Read the book <span class="ft">PDF</span><svg aria-hidden="true"><use href="#i-ext"/></svg></a></li>
           </ul>
         </div>
       </article>
