@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "pitches": {
     "NKE": {
       "side": "short",
@@ -12,18 +12,18 @@
       "stop": 47.88,
       "horizon_end": "2027-10-22",
       "last": {
-        "date": "2026-12-28",
-        "price": 33.69
+        "date": "2026-12-29",
+        "price": 33.42
       },
-      "return": -0.1211,
-      "position": 0.1211,
-      "progress": 0.6471,
+      "return": -0.1281,
+      "position": 0.1281,
+      "progress": 0.6848,
       "status": "open",
       "benchmark": {
         "name": "S&P 500",
-        "return": -0.0319
+        "return": -0.0352
       },
-      "relative": 0.0892
+      "relative": 0.0929
     },
     "CPRT": {
       "side": "long",
@@ -36,18 +36,18 @@
       "stop": null,
       "horizon_end": "2027-09-25",
       "last": {
-        "date": "2026-12-28",
-        "price": 33.96
+        "date": "2026-12-29",
+        "price": 34.09
       },
-      "return": 0.2309,
-      "position": 0.2309,
-      "progress": 0.656,
+      "return": 0.2356,
+      "position": 0.2356,
+      "progress": 0.6694,
       "status": "open",
       "benchmark": {
         "name": "S&P 500",
-        "return": -0.0419
+        "return": -0.0452
       },
-      "relative": 0.2728
+      "relative": 0.2808
     },
     "FTAI": {
       "side": "long",
