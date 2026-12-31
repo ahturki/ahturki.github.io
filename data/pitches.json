@@ -12,18 +12,18 @@
       "stop": 47.88,
       "horizon_end": "2027-10-22",
       "last": {
-        "date": "2026-12-29",
-        "price": 33.42
+        "date": "2026-12-30",
+        "price": 32.47
       },
-      "return": -0.1281,
-      "position": 0.1281,
-      "progress": 0.6848,
+      "return": -0.1529,
+      "position": 0.1529,
+      "progress": 0.8173,
       "status": "open",
       "benchmark": {
         "name": "S&P 500",
-        "return": -0.0352
+        "return": -0.0433
       },
-      "relative": 0.0929
+      "relative": 0.1096
     },
     "CPRT": {
       "side": "long",
@@ -36,18 +36,18 @@
       "stop": null,
       "horizon_end": "2027-09-25",
       "last": {
-        "date": "2026-12-29",
-        "price": 34.09
+        "date": "2026-12-30",
+        "price": 33.66
       },
-      "return": 0.2356,
-      "position": 0.2356,
-      "progress": 0.6694,
+      "return": 0.22,
+      "position": 0.22,
+      "progress": 0.6251,
       "status": "open",
       "benchmark": {
         "name": "S&P 500",
-        "return": -0.0452
+        "return": -0.0532
       },
-      "relative": 0.2808
+      "relative": 0.2732
     },
     "FTAI": {
       "side": "long",
